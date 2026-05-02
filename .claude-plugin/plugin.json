@@ -1,0 +1,12 @@
+{
+  "name": "cowork-bridge-windows",
+  "version": "0.1.0",
+  "description": "Lets Claude execute scripts on the user's Windows host from inside Cowork's Linux sandbox. For tasks that need native Windows tools (PowerShell, Excel COM, Active Directory) or LAN access (printers, IoT devices, on-prem APIs).",
+  "author": {
+    "name": "Matt Myers"
+  },
+  "homepage": "https://github.com/mmyers109/cowork-bridge-windows",
+  "repository": "https://github.com/mmyers109/cowork-bridge-windows",
+  "keywords": ["windows", "bridge", "powershell", "execution", "cowork"],
+  "license": "MIT"
+}

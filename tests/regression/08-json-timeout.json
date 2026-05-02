@@ -1,0 +1,5 @@
+{
+  "protocol_version": 1,
+  "command": "ping -n 5 127.0.0.1",
+  "timeout_seconds": 2
+}

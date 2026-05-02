@@ -1,0 +1,4 @@
+{
+  "protocol_version": 1,
+  "command": "echo json envelope basic test && hostname"
+}

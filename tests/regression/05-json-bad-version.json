@@ -1,0 +1,4 @@
+{
+  "protocol_version": 99,
+  "command": "echo this should not run"
+}

@@ -1,0 +1,5 @@
+{
+  "protocol_version": 1,
+  "command": "echo Custom env BRIDGE_TEST_VAR is %BRIDGE_TEST_VAR%",
+  "env": { "BRIDGE_TEST_VAR": "hello-from-claude" }
+}
