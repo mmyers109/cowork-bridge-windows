@@ -64,7 +64,7 @@ Files with other extensions are ignored. Files newer than 3 seconds are skipped 
   "output": "<merged stdout+stderr>",
   "exec_error": null,
   "ps_version": "5.1.26100.8328",
-  "computer": "MATT-DESKTOP"
+  "computer": "EXAMPLE-PC"
 }
 ```
 
